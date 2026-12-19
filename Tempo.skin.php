@@ -2,6 +2,9 @@
 
 use MediaWiki\Html\Html;
 use MediaWiki\Linker\Linker;
+use MediaWiki\Output\OutputPage;
+use MediaWiki\Parser\Sanitizer;
+use MediaWiki\SpecialPage\SpecialPage;
 
 /**
  * Inherit main code from SkinTemplate, set the CSS and template filter.

@@ -9,6 +9,8 @@ use MediaWiki\Extension\Notifications\NotifUser;
 use MediaWiki\Extension\Notifications\Services;
 use MediaWiki\Html\Html;
 use MediaWiki\MediaWikiServices;
+use MediaWiki\Registration\ExtensionRegistry;
+use MediaWiki\SpecialPage\SpecialPage;
 
 class NotificationsMenuTemplate extends BaseTemplate {
 
