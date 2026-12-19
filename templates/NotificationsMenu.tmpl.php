@@ -23,13 +23,7 @@ class NotificationsMenuTemplate extends BaseTemplate {
 	private function addEchoNotifications() {
 		$user = $this->data['user'];
 
-		// [[phab:T301381]] avoid fataling with Echo installed.
-		if ( method_exists( 'EchoAttributeManager', 'newFromGlobalVars' ) ) {
-			$attributeManager = EchoAttributeManager::newFromGlobalVars();
-		} else {
-			// @see https://github.com/wikimedia/mediawiki-extensions-Echo/commit/596729d852ae5fe8c6b3f43c582982f15ac349f3
-			$attributeManager = Services::getInstance()->getAttributeManager();
-		}
+		$attributeManager = Services::getInstance()->getAttributeManager();
 
 		$eventTypes = $attributeManager->getUserEnabledEvents( $user, 'web' );
 		$mapper = new NotificationMapper();
